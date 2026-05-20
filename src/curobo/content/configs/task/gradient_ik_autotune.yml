@@ -93,7 +93,7 @@ lbfgs:
   sync_cuda_time: true
   use_coo_sparse: true
   use_cuda_graph: true
-  use_cuda_kernel: true
+  use_cuda_kernel: false
   use_cuda_line_search_kernel: true
   use_cuda_update_best_kernel: true
   use_shared_buffers_kernel: true

@@ -77,7 +77,7 @@ lbfgs:
   use_cuda_graph: True
   n_problems: 1
   store_debug: False
-  use_cuda_kernel: True
+  use_cuda_kernel: False
   use_shared_buffers_kernel: True
   stable_mode: True
   line_search_type: "approx_wolfe" #"wolfe"

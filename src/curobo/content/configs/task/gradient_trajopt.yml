@@ -93,7 +93,7 @@ lbfgs:
   use_cuda_graph: True
   n_problems: 1
   store_debug: False
-  use_cuda_kernel: True
+  use_cuda_kernel: False
   stable_mode: True
   line_search_type: "approx_wolfe"
   use_cuda_line_search_kernel: True

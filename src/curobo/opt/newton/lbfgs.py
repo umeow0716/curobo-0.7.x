@@ -93,7 +93,7 @@ def jit_lbfgs_update_buffers(
 class LBFGSOptConfig(NewtonOptConfig):
     history: int = 10
     epsilon: float = 0.01
-    use_cuda_kernel: bool = True
+    use_cuda_kernel: bool = False
     stable_mode: bool = True
     use_shared_buffers_kernel: bool = True
 
